@@ -114,18 +114,18 @@
       var body = [
         'Name: ' + el.name.value.trim(),
         'Email: ' + el.email.value.trim(),
-        'Video link: ' + el.link.value.trim(),
+        'Channel link: ' + el.link.value.trim(),
         'Interested in: ' + needs,
-        'Videos per month: ' + el.volume.value,
+        'Plan: ' + el.volume.value,
         'Time zone: ' + el.tz.value,
         '',
         el.msg.value.trim()
       ].join('\n');
-      var href = 'mailto:hello@praxak.com?subject=' + encodeURIComponent('Free trial edit request from ' + el.name.value.trim()) + '&body=' + encodeURIComponent(body);
+      var href = 'mailto:hello@praxak.com?subject=' + encodeURIComponent('Free channel audit request from ' + el.name.value.trim()) + '&body=' + encodeURIComponent(body);
       window.location.href = href;
       var note = document.createElement('div');
       note.className = 'mail-note';
-      note.innerHTML = '<b>Your email app should open with the request filled in.</b><span class="muted">If it didn’t, email hello@praxak.com with your video link and we’ll take it from there.</span>';
+      note.innerHTML = '<b>Your email app should open with the request filled in.</b><span class="muted">If it didn’t, email hello@praxak.com with your channel link and we’ll take it from there.</span>';
       var old = $('.mail-note', form); if (old) old.remove();
       form.appendChild(note);
     });
