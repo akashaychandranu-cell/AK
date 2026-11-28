@@ -4,7 +4,7 @@
    Pages: network first (fresh when online), cached copy when offline.
    Everything else: cache first, refreshed in the background.
    Bump VERSION whenever you change files so visitors get the new ones. */
-var VERSION = 'praxak-v1';
+var VERSION = 'praxak-v2';
 var CORE = [
   './', 'index.html', 'work.html', 'services.html', 'plans.html', 'about.html', 'contact.html', '404.html',
   'assets/style.css', 'assets/main.js', 'assets/fonts.css',
